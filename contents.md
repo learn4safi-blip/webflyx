@@ -1,5 +1,5 @@
 # contents
 
-## Hashing Functions
-
-A hashing function typically returns a fixed-size string or number, often represented as a hexadecimal string. The specific return type depends on the hashing algorithm used (e.g., MD5, SHA-256) and its implementation.
+- titles.md: The movie titles in the WebFlyx collection
+- classics.csv: A comma-separated list of classic movies
+- quotes: A directory of files containing memorable quotes from movies
